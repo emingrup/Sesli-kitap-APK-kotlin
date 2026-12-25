@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#3D5845"/>
+  <rect x="36" y="36" width="440" height="440" rx="72" fill="#F6F2EA"/>
+  <rect x="58" y="58" width="396" height="396" rx="56" fill="none" stroke="#D5CBB8" stroke-width="4"/>
+  <!-- Open book spine & pages -->
+  <path d="M118 164 C172 152, 224 162, 256 184 C288 162, 340 152, 394 164 L394 348 C340 336, 288 346, 256 368 C224 346, 172 336, 118 348 Z" fill="#EFE9DC" stroke="#1E1B18" stroke-width="8" stroke-linejoin="round"/>
+  <line x1="256" y1="184" x2="256" y2="368" stroke="#4A6B53" stroke-width="6"/>
+  <!-- Left page lines -->
+  <line x1="146" y1="212" x2="226" y2="212" stroke="#7A7267" stroke-width="6" stroke-linecap="round"/>
+  <line x1="146" y1="242" x2="226" y2="242" stroke="#7A7267" stroke-width="6" stroke-linecap="round"/>
+  <line x1="146" y1="272" x2="214" y2="272" stroke="#7A7267" stroke-width="6" stroke-linecap="round"/>
+  <!-- Right page audio wave -->
+  <line x1="292" y1="256" x2="292" y2="280" stroke="#4A6B53" stroke-width="8" stroke-linecap="round"/>
+  <line x1="316" y1="232" x2="316" y2="304" stroke="#4A6B53" stroke-width="8" stroke-linecap="round"/>
+  <line x1="340" y1="212" x2="340" y2="324" stroke="#4A6B53" stroke-width="8" stroke-linecap="round"/>
+  <line x1="364" y1="244" x2="364" y2="292" stroke="#4A6B53" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.SesliKitap" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#1E1B4B</item>
+        <item name="android:navigationBarColor">#1E1B4B</item>
+    </style>
+</resources>
