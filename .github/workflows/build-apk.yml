@@ -21,8 +21,9 @@ jobs:
         java-version: '17'
         cache: 'gradle'
 
-    - name: Setup Gradle
-      uses: gradle/actions/setup-gradle@v3
+    - name: Setup Android SDK
+      uses: android-actions/setup-android@v3
+      id: android
 
     - name: Make gradlew executable
       run: |
@@ -32,7 +33,9 @@ jobs:
     - name: Build Debug APK
       run: |
         cd android
-        ./gradlew assembleDebug
+        ./gradlew assembleDebug --stacktrace
+      env:
+        ANDROID_SDK_ROOT: ${{ steps.android.outputs.android-home }}
 
     - name: Upload APK Artifact
       uses: actions/upload-artifact@v4
